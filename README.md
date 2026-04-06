@@ -70,6 +70,6 @@ http://localhost:9090/swagger-ui/index.html
 ![Login](screenshots/login.png)
 
 3. Dashboard
-![Dashboard](screenshots/admindashboard.png)
+![Dashboard](screenshots/dashboard.png)
 
 
